@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "570d7898d2879eb2",
+    "type": "split",
+    "children": [
+      {
+        "id": "0884b560f1e52247",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1eef65d4a59576c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/CHANGELOG.20260331133201M.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CHANGELOG.20260331133201M"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "72bb33fa165e55cc",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb47298e8664e70d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "adfce083528cfc6a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "94cbd741716187b0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "93d79ee6c8b8fa50",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 311.5
+  },
+  "right": {
+    "id": "9add309835814509",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f617f0d7c8caec4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3103215e620ec16",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/CHANGELOG.20260331133201M.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de CHANGELOG.20260331133201M"
+            }
+          },
+          {
+            "id": "c9c05ac560a6a013",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/CHANGELOG.20260331133201M.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de CHANGELOG.20260331133201M"
+            }
+          },
+          {
+            "id": "4c872891c14bfa9b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "baec623719230758",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "c8cd6fb6cbfb1d1c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/CHANGELOG.20260331133201M.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de CHANGELOG.20260331133201M"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "b1eef65d4a59576c",
+  "lastOpenFiles": [
+    "docs/PASOS.20260331135737M.md",
+    "vite.config.js.timestamp-1774960284943-7d524ace4dd52.mjs",
+    "vite.config.js.timestamp-1774960128906-f35a3d86e1882.mjs",
+    "frontend/styles",
+    "frontend/public/index.html",
+    "frontend/public",
+    "frontend/components/Skills.jsx",
+    "frontend/components/SkillBadge.jsx",
+    "frontend/components/Contact.jsx",
+    "frontend/components/Projects.jsx",
+    "frontend/components/Hero.jsx",
+    "docs/CHANGELOG.20260331133201M.md",
+    "node_modules/object-assign/readme.md",
+    "node_modules/serve-static/README.md",
+    "node_modules/serve-static/HISTORY.md",
+    "node_modules/cookie/SECURITY.md",
+    "node_modules/cookie/README.md",
+    "node_modules/cookie-signature/History.md",
+    "node_modules/cookie-signature/Readme.md",
+    "node_modules/mime-types/README.md",
+    "node_modules/mime-types/HISTORY.md",
+    "node_modules/negotiator/README.md",
+    "node_modules/negotiator/HISTORY.md",
+    "node_modules/accepts/README.md",
+    "node_modules/accepts/HISTORY.md",
+    "node_modules/ipaddr.js/README.md",
+    "node_modules/forwarded/README.md",
+    "node_modules/forwarded/HISTORY.md",
+    "node_modules/proxy-addr/README.md",
+    "node_modules/proxy-addr/HISTORY.md",
+    "node_modules/range-parser/README.md",
+    "node_modules/range-parser/HISTORY.md",
+    "node_modules/fresh/README.md",
+    "node_modules/fresh/HISTORY.md",
+    "node_modules/etag/HISTORY.md",
+    "node_modules/etag/README.md",
+    "node_modules/concurrently/docs/demo.gif"
+  ]
+}

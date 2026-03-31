@@ -2,11 +2,9 @@ import React from 'react';
 import SkillBadge from './SkillBadge';
 
 function Skills() {
-  const skills = ["React"];
-  // 👆 Utiliza Copilot Autocompletado aquí para completar más skills
+  const skills = ["React", "JavaScript", "CSS3", "Node.js", "Git"];
   
-  const aboutMe = "Soy un desarrollador";
-  // 👆 Utiliza Copilot Autocompletado para ampliar esta sección
+  const aboutMe = "Soy un desarrollador Full Stack con 5+ años de experiencia en tecnologías modernas. Especializado en crear interfaces intuitivas y arquitecturas backend escalables. Apasionado por la calidad de código y las mejores prácticas.";
 
   return (
     <section className="skills">
